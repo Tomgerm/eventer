@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun:*)",
+      "Bash(npx ng build:*)",
+      "Bash(npx ng test:*)",
+      "Bash(npm audit:*)",
+      "mcp__claude_ai_Figma__get_screenshot",
+      "mcp__claude_ai_Figma__get_metadata",
+      "mcp__claude_ai_Figma__get_design_context",
+      "Bash(npm install:*)",
+      "Bash(node -e:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: add D3.js org structure visualization and Bun dev backend\n\nIntegrate interactive force-directed graph from Figma design as new\nlanding page section showing bodies, members, and their connections.\nAdd Bun+SQLite backend-dev with entities, mappers, routes, and tests.\nExpand seed data to 15 persons, 13 bodies, 34 cross-functional memberships.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(npm uninstall:*)",
+      "Bash(git remote get-url:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebFetch(domain:gwg-ev.org)",
+      "WebFetch(domain:www.gwg-ev.org)",
+      "WebFetch(domain:getuikit.com)",
+      "Bash(git status:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh pr create:*)",
+      "Bash(git checkout:*)",
+      "Bash(git merge:*)",
+      "Bash(gh auth status)",
+      "Bash(git branch -m master main)"
+    ]
+  }
+}
